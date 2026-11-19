@@ -26,6 +26,15 @@ autoload -Uz compinit && compinit
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'   # case-insensitive
 zstyle ':completion:*' menu select                       # arrow through matches
 
+# - - - Directories - - -
+# Typing a directory name alone cds into it, so `..` goes up one level.
+# The aliases cover the deeper jumps, and `-` returns to the previous one.
+
+setopt auto_cd
+alias ...='cd ../..'
+alias ....='cd ../../..'
+alias -- -='cd -'
+
 # - - - Keybindings - - -
 # Emacs mode, set explicitly: zsh picks vi mode on its own when $EDITOR or
 # $VISUAL mentions vi. Up/Down search history for lines starting with
