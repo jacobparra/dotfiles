@@ -42,6 +42,10 @@ alias -- -='cd -'
 
 bindkey -e
 
+# Word motions and deletions stop at punctuation like / . - as they do in
+# macOS text fields; by default zsh treats most of it as part of the word.
+WORDCHARS='_'
+
 autoload -Uz up-line-or-beginning-search down-line-or-beginning-search
 zle -N up-line-or-beginning-search
 zle -N down-line-or-beginning-search
