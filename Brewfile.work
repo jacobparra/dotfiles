@@ -4,7 +4,7 @@ brew "glab"
 brew "cloudflared"
 brew "nginx"
 brew "firebase-cli"
-brew "anomalyco/tap/opencode"
+brew "anomalyco/tap/opencode-v2"
 
 cask "gcloud-cli"
 cask "postman"
