@@ -13,11 +13,12 @@ brew "docker"
 brew "docker-compose"
 
 cask "orcaslicer"
-cask "freecad"
+cask "tangency-labs/tap/solidcraft"
 cask "tailscale-app"
 cask "google-drive"
 cask "eddmann/tap/claudemeter"
 cask "codex"
+cask "android-platform-tools"
 
 # Installed by hand, on purpose:
 #   - Autodesk Fusion: ships its own updater and uninstaller, which fight
