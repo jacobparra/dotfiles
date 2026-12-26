@@ -140,6 +140,12 @@ execute \
      defaults -currentHost write NSGlobalDomain com.apple.mouse.tapBehavior -int 1" \
     "Tap to click"
 
+# Force click opens Look Up (the dictionary popover). The other trigger, the
+# three-finger tap, is already off by default.
+execute \
+    "defaults write NSGlobalDomain com.apple.trackpad.forceClick -bool false" \
+    "No Look Up on force click"
+
 execute \
     "defaults write NSGlobalDomain com.apple.trackpad.scaling -float 1 && \
      defaults write NSGlobalDomain com.apple.mouse.scaling -float 1" \
